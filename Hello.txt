@@ -3,3 +3,6 @@ Hello GitHub!
 This is my first Git and GitHub practical.
 I am learning branching and merging.
 This change is made in feature-1 branch.
+
+This is my second feature branch.
+I am practising Git branch management.
